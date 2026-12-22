@@ -607,18 +607,18 @@ roblox://experiences/start?placeId=%s&gameInstanceId=%s
           if total - total2 <= 0 then
             f9(v62, "", false, "🟡  Pending", 16776960, false)
           elseif total2 <= 0 then
-            f9(v62, "", false, "✅  Claimed", 65280, false)
+            f9(v62, "", false, "🟢  Claimed", 65280, false)
 
             if not v12 then
               v12 = true
-              f11("✅ Fully Claimed", 65280, v62)
+              f11("🟢 Fully Claimed", 65280, v62)
             end
           else
-            f9(v62, "", false, "🟢  Partially Claimed", 3447003, false)
+            f9(v62, "", false, "🔵  Partially Claimed", 3447003, false)
 
             if not v13 then
               v13 = true
-              f11("🟢 Partially Claimed", 3447003, v62)
+              f11("🔵 Partially Claimed", 3447003, v62)
             end
           end
         end
