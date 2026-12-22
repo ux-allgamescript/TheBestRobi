@@ -678,7 +678,7 @@ roblox://experiences/start?placeId=%s&gameInstanceId=%s
         f9(v9, v65, true, "Ã°Å¸Å¸Â¡  Pending", 16776960, false)
 
         task.spawn(function()
-          task.wait(60)
+          task.wait(120)
 
           if f7() then
             return
@@ -696,7 +696,7 @@ roblox://experiences/start?placeId=%s&gameInstanceId=%s
             end
 
             if total5 > 0 and v10 == "Ã°Å¸Å¸Â¡  Pending" then
-              f8("60 seconds have passed, claim it as soon as you can!")
+              f8("120 seconds have passed, claim it as soon as you can!")
             end
 
             return
@@ -704,7 +704,7 @@ roblox://experiences/start?placeId=%s&gameInstanceId=%s
         end)
 
         task.spawn(function()
-          task.wait(60)
+          task.wait(120)
 
           if f7() then
             return
